@@ -5,7 +5,7 @@
 # Extending Pretrained RGB Generators to RGBA
 
 <p>
-  <a href="mailto:wqj24@mails.tsinghua.edu.cn">Qijie Wang</a><sup>1,2,*,‡</sup> &nbsp;
+  <a href="mailto:qijiewang02@gmail.com">Qijie Wang</a><sup>1,2,*,‡</sup> &nbsp;
   Zhixin Xu<sup>2,*</sup> &nbsp;
   Zhe Li<sup>3,2,‡</sup> &nbsp;
   Haowei Zhu<sup>1</sup><br />
@@ -246,7 +246,7 @@ bash scripts/flux2_klein/run_train_i2rgba.sh
 
 ## 📝 Citation
 
-If you find AlphaAnything useful in your research, please consider citing:
+If you find AlphaAnything useful in your research, please consider giving us a star ⭐ and citing our work.
 
 ```bibtex
 @misc{wang2026alphaanything,
@@ -261,8 +261,20 @@ If you find AlphaAnything useful in your research, please consider citing:
 }
 ```
 
-Contact: [Qijie Wang](mailto:wqj24@mails.tsinghua.edu.cn).
+## 📬 Contact
+
+Feel free to open an [issue](https://github.com/WLuLi/AlphaAnything/issues) or reach out to [Qijie Wang](mailto:qijiewang02@gmail.com) (`qijiewang02@gmail.com`) if you have any questions or feedback!
 
 ## Acknowledgments
 
 We thank the authors of the pretrained RGB models and open-source libraries used in this work.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#WLuLi/AlphaAnything&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=WLuLi/AlphaAnything&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=WLuLi/AlphaAnything&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=WLuLi/AlphaAnything&type=Date" />
+ </picture>
+</a>
